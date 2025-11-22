@@ -1,0 +1,13 @@
+{
+    "csv_folder": "D:\\DATA",
+    "customize_panel": {
+        "enabled": false,
+        "geometry": "360x260+350+422",
+        "theme": "dark"
+    },
+    "artwork_viewer": {
+        "enabled": false,
+        "geometry": "600x600+660+10",
+        "theme": "dark"
+    }
+}
